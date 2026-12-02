@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "identityapp1": {
+      "restored": true,
+      "restoreTime": "2025-04-13T00:23:21.8800689Z"
+    },
+    "mssql1": {
+      "restored": true,
+      "restoreTime": "2025-04-13T00:20:03.5320385Z"
+    }
+  },
+  "parameters": {
+    "mssql1.subscriptionId": {
+      "Name": "mssql1.subscriptionId",
+      "Type": "subscription",
+      "Value": "f97e3abc-bedb-4d2a-9081-9f02d4d72d7a"
+    },
+    "mssql1.resourceGroupName": {
+      "Name": "mssql1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "BookApp"
+    }
+  }
+}

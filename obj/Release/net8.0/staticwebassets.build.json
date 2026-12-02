@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "zaaR6odWqp3a9LqG7HMK+RpCQBEqjFU6CI4iJ0QnttI=",
+  "Source": "BookDatabaseAPI",
+  "BasePath": "_content/BookDatabaseAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
